@@ -15,16 +15,15 @@ nav button{background:#ffffff12;border:1px solid #bca36f;color:#fff4df;padding:9
 button{font:inherit;cursor:pointer;border:0;border-radius:999px;background:var(--wine);color:white;padding:11px 22px;font-weight:bold}
 button:hover{filter:brightness(1.12)}.panel{background:var(--cream);color:var(--ink);border:1px solid var(--gold);border-radius:22px;padding:22px;margin:16px 0;box-shadow:0 12px 32px #0004}
 .panel h2{color:var(--wine);text-align:center;margin:0 0 12px}.intro{text-align:center;font-size:18px}.small{text-align:center;color:#715e59;font-size:13px}
-.tab{display:none}.tab.active{display:block}.card-art{--ink:#fff5df;position:relative;isolation:isolate;text-align:center;overflow:hidden;width:min(100%,520px);min-height:0;margin:0 auto;padding:18px 15px 16px;border:1px solid #d9b66f;border-radius:20px;color:var(--ink);background-color:#54283f;background-image:url('IMG_9ba2deab-5629-40d0-8540-a3efc9653ce1.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;box-shadow:inset 0 0 0 5px #ffffff18,inset 0 0 0 7px #d9b66f99; text-shadow:0 2px 7px #160e1b; }
-.card-art:before,.card-art:after{content:"✦";position:absolute;z-index:-1;color:#e8c77e;font-size:90px;opacity:.22;line-height:1}.card-art:before{top:8px;right:13px}.card-art:after{bottom:4px;left:13px}
+.tab{display:none}.tab.active{display:block}.card-art{--ink:#17121a;position:relative;isolation:isolate;text-align:center;overflow:hidden;width:min(100%,520px);min-height:0;margin:0 auto;padding:18px 15px 16px;border:1px solid #d9b66f;border-radius:20px;color:#17121a;background-color:#54283f;background-image:linear-gradient(rgba(255,248,237,.84),rgba(255,248,237,.84)),url('IMG_9ba2deab-5629-40d0-8540-a3efc9653ce1.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;box-shadow:inset 0 0 0 5px #ffffff18,inset 0 0 0 7px #d9b66f99;text-shadow:none}
+.card-art:before,.card-art:after{content:"✦";position:absolute;z-index:-1;color:#b58a43;font-size:90px;opacity:.22;line-height:1}.card-art:before{top:8px;right:13px}.card-art:after{bottom:4px;left:13px}
 .card-art .topline{display:none}
-
-.card-art h2{font-size:clamp(22px,4.5vw,29px);line-height:1.5;color:#ffe4a8;margin:3px 0 7px;text-shadow:0 3px 12px #160e1b88}
+.card-art h2{font-size:clamp(22px,4.5vw,29px);line-height:1.5;color:#241722;margin:3px 0 7px;text-shadow:none;font-weight:900}
 .card-art .message{font-size:14px;line-height:1.9;max-width:460px;margin:0 auto;color:#17121a;font-weight:900;text-shadow:none}
-.card-art .rule{width:76px;height:1px;background:linear-gradient(90deg,transparent,#e6c77e,transparent);margin:9px auto}
-.card-art .signature{font-size:12px;line-height:1.8;color:#f0d69c}
-.card-art .wish{font-size:11px;color:#e9d9c3;margin-top:5px}
-.card-art .sparkle{position:absolute;color:#f4d991;opacity:.65;font-size:16px}
+.card-art .rule{width:76px;height:1px;background:linear-gradient(90deg,transparent,#a77b32,transparent);margin:9px auto}
+.card-art .signature{font-size:12px;line-height:1.8;color:#241722;font-weight:900;text-shadow:none}
+.card-art .wish{font-size:11px;color:#241722;font-weight:900;text-shadow:none;margin-top:5px}
+.card-art .sparkle{position:absolute;color:#a77b32;opacity:.65;font-size:16px}
 .card-art .s1{top:24%;left:12%}.card-art .s2{top:18%;right:15%}.card-art .s3{bottom:23%;right:11%}
 .poem{white-space:pre-line;text-align:center;line-height:2.25;font-size:16px;padding:10px;color:#35283b}
 .meaning{background:#f5ead8;border-right:4px solid var(--gold);border-radius:10px;padding:12px 15px}
@@ -94,7 +93,6 @@ const ghazals=[
 {t:'راهیست راه عشق که هیچش کناره نیست',p:`راهیست راه عشق که هیچش کناره نیست\nآنجا جز آن که جان بسپارند چاره نیست\n\nهر گه که دل به عشق دهی خوش دمی بود\nدر کار خیر حاجت هیچ استخاره نیست\n\nما را ز哲مت دل مشو ای دوست غافل\nکز مهر تو به جز به وفا راه چاره نیست`,m:'این فال دعوت به جدیت و صداقت در انتخاب‌هاست. اگر هدفی را ارزشمند می‌دانی، مسئولیت مسیرش را بپذیر و با شجاعت و اخلاق پیش برو.'},
 {t:'باغ مرا چه حاجت سرو و صنوبر است',p:`باغ مرا چه حاجت سرو و صنوبر است\nشمشاد خانه‌پرور ما از که کمتر است\n\nای نازنین پسر تو چه مذهب گرفته‌ای\nکت خون ما حلال‌تر از شیر مادر است\n\nچون نقش غم ز دور ببینی شراب خواه\nتشخیص کرده‌ایم و مداوا مقرر است\n\nاز آستان پیر مغان سر چرا کشیم\nدولت در آن سرا و گشایش در آن در است`,m:'این فال به ارزش داشته‌ها و توانایی‌های خودت اشاره می‌کند. خودت را با دیگران نسنج؛ ظرفیت‌های خودت را بشناس و برای شکوفایی‌شان قدم بردار.'},
 {t:'نفس باد صبا مشک‌فشان خواهد شد',p:`نفس باد صبا مشک‌فشان خواهد شد\nعالم پیر دگرباره جوان خواهد شد\n\nارغوان جام عقیقی به سمن خواهد داد\nچشم نرگس به شقایق نگران خواهد شد\n\nاین تطاول که کشید از غم هجران بلبل\nتا سراپرده گل نعره‌زنان خواهد شد\n\nگر ز مسجد به خرابات شدم خرده مگیر\nمجلس وعظ دراز است و زمان خواهد شد`,m:'نشانه‌های تازه شدن و امید در این فال پررنگ است. فرصت‌های جدید را جدی بگیر و برای تغییرهای خوب آماده باش؛ گاهی پس از انتظار، فصل تازه‌ای آغاز می‌شود.'}
-
 ];
 let prev=-1;function drawHafez(){let n;do{n=Math.floor(Math.random()*ghazals.length)}while(n===prev&&ghazals.length>1);prev=n;let f=ghazals[n];document.getElementById('htitle').textContent=f.t;document.getElementById('hpoem').textContent=f.p;document.getElementById('hmeaning').textContent=f.m;document.getElementById('hresult').style.display='block'}
 const challenges=['📸 یک عکس یلدایی بگیر و برای ما بفرست؛ بهترین عکس یلدایی جایزه می‌گیره!','💌 به کسی که مدت‌هاست باهاش ارتباط نداری پیام بده و شب یلدا رو تبریک بگو.','🎞️ یک خاطره خوب از شب یلدا، به‌خصوص با حال‌وهوای دانشگاهی، برامون بفرست.','🎤 یک غزل از حافظ بخون و فایل صوتی‌اش رو برامون بفرست.'];
