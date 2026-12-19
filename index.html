@@ -33,6 +33,10 @@ button:hover{filter:brightness(1.12)}.panel{background:var(--cream);color:var(--
 .result{font-weight:bold;text-align:center;color:var(--wine);font-size:18px;min-height:54px}
 .cta{display:inline-block;color:#792b43;font-weight:bold;text-decoration:none;direction:ltr}
 footer{text-align:center;color:#e1d2b4;font-size:12px;padding:16px}
+/* Yalda background music */
+.yalda-music-toggle{position:fixed;left:14px;bottom:14px;z-index:1000;border:1px solid #dfbd78;border-radius:999px;background:linear-gradient(145deg,#8b304b,#581b35);color:#fff4df;padding:11px 16px;font: bold 13px Tahoma;box-shadow:0 5px 18px #180b1d55;cursor:pointer}
+.yalda-music-toggle:active{transform:scale(.97)}
+
 @media(max-width:480px){.panel{padding:17px}.poem{font-size:15px}}
 
 /* Yalda postcard envelope reveal */
@@ -107,7 +111,42 @@ footer{text-align:center;color:#e1d2b4;font-size:12px;padding:16px}
 </section>
 <footer>انجمن اسلامی دانشجویان مستقل دانشگاه علوم پزشکی قم · شب یلدای ۱۴۰۵</footer>
 </main>
+
+<audio id="yaldaBackgroundMusic" loop preload="auto">
+  <source src="Kalmast%20%E2%80%93%20Shabe%20Yalda%20(128).mp3" type="audio/mpeg">
+</audio>
+<button id="yaldaMusicToggle" class="yalda-music-toggle" type="button" aria-label="پخش یا توقف موسیقی یلدا" onclick="toggleYaldaMusic()">🎵 پخش آهنگ یلدا</button>
 <script>
+
+const yaldaMusic=document.getElementById('yaldaBackgroundMusic');
+const yaldaMusicButton=document.getElementById('yaldaMusicToggle');
+let yaldaMusicStarted=false;
+if(yaldaMusic){yaldaMusic.volume=0.42;}
+function syncYaldaMusicButton(){
+  if(!yaldaMusic||!yaldaMusicButton)return;
+  yaldaMusicButton.textContent=yaldaMusic.paused?'🎵 پخش آهنگ یلدا':'⏸ توقف آهنگ';
+}
+function startYaldaMusic(){
+  if(!yaldaMusic||yaldaMusicStarted)return;
+  yaldaMusic.play().then(()=>{
+    yaldaMusicStarted=true;
+    syncYaldaMusicButton();
+    document.removeEventListener('pointerdown',startYaldaMusic);
+    document.removeEventListener('keydown',startYaldaMusic);
+  }).catch(()=>{syncYaldaMusicButton();});
+}
+function toggleYaldaMusic(){
+  if(!yaldaMusic)return;
+  if(yaldaMusic.paused){
+    yaldaMusic.play().then(()=>{yaldaMusicStarted=true;syncYaldaMusicButton();}).catch(()=>{syncYaldaMusicButton();});
+  }else{
+    yaldaMusic.pause();
+    syncYaldaMusicButton();
+  }
+}
+document.addEventListener('pointerdown',startYaldaMusic,{passive:true});
+document.addEventListener('keydown',startYaldaMusic);
+window.addEventListener('load',()=>{startYaldaMusic();syncYaldaMusicButton();});
 
 function openPostcard(){const scene=document.getElementById('postcardScene');if(!scene)return;scene.classList.add('opened');}
 function closePostcard(){const scene=document.getElementById('postcardScene');if(!scene)return;scene.classList.remove('opened');}
